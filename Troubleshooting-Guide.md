@@ -1,7 +1,7 @@
 While developing with ScrollMagic something got stuck and you don't know what went wrong?  
 To help you get to the bottom of it, please follow this guide:
 
-### 1. Is your console clean?.
+### 1. Is your console clean?
 ScrollMagic spits out a lot of useful debugging information to the console of your browser.
 So make sure to check it first when inspecting the problem.  
 In Chrome the console is opened by clicking "View → Developer → JavaScript console".
@@ -55,4 +55,6 @@ Some problems are caused by other elements, scripts or overlapping scenes on the
 Chances are someone already ran across something similar to what you're experiencing.  
 Check [stackoverflow](http://stackoverflow.com/questions/tagged/scrollmagic) or use the [GitHub search](https://github.com/janpaepke/ScrollMagic/search) at the top of the page to see if there's already a solution waiting for you.
 
-## Happy Debugging!
+
+
+## Happy Bughunting!
