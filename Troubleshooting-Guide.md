@@ -1,4 +1,4 @@
-While developing with ScrollMagic something became stuck and you don't know what went wrong?  
+While developing with ScrollMagic something got stuck and you don't know what went wrong?  
 To help you get to the bottom of it, please follow this guide:
 
 ### 1. Is your console clean?.
